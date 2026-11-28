@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>OndoPerps.SpotApi</RootNamespace>
+    <AssemblyName>OndoPerps.SpotApi</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsAotCompatible>true</IsAotCompatible>
+    <IsTrimmable>true</IsTrimmable>
+    <EnableConfigurationBindingGenerator>true</EnableConfigurationBindingGenerator>
+
+    <IsPackable>true</IsPackable>
+    <PackageId>OndoPerps.SpotApi</PackageId>
+    <VersionPrefix>1.0.0</VersionPrefix>
+    <VersionSuffix>preview.1</VersionSuffix>
+    <Title>OndoPerps.SpotApi (Unofficial)</Title>
+    <Description>Unofficial .NET client for the Ondo Perps Spot API. Typed REST and WebSocket access to Spot market data, Spot trading (limit/market orders, amend, batch, cancel), Spot balances and transfers, deposits, withdrawals, address book and API key management, with built-in HMAC request signing, pagination, rate limiting and error mapping. Not affiliated with or endorsed by Ondo.</Description>
+    <PackageTags>ondo;ondoperps;ondo-perps;spot;trading;exchange;crypto;tokenized-stocks;rest;websocket;api;sdk;client</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/emin-karadag/ondoperps-spot</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageReleaseNotes>Initial preview: Spot REST (market data, trading, balances, transfers), shared account features (wallet, address book, API keys, SIWE challenge relay) and a minimal WebSocket client.</PackageReleaseNotes>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <EnablePackageValidation>true</EnablePackageValidation>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\assets\icon.png" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Http" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
+    <PackageReference Include="System.Threading.RateLimiting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="OndoPerps.SpotApi.Tests" />
+  </ItemGroup>
+
+</Project>

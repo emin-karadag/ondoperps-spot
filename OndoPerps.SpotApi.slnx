@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/OndoPerps.SpotApi.Sample.Console/OndoPerps.SpotApi.Sample.Console.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/OndoPerps.SpotApi/OndoPerps.SpotApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OndoPerps.SpotApi.IntegrationTests/OndoPerps.SpotApi.IntegrationTests.csproj" />
+    <Project Path="tests/OndoPerps.SpotApi.Tests/OndoPerps.SpotApi.Tests.csproj" />
+  </Folder>
+</Solution>
